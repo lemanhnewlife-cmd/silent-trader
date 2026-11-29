@@ -102,11 +102,13 @@
           <label for="payment_method">Hình thức thanh toán</label>
           <select id="payment_method" onchange="toggleMomo()">
             <option value="SHIP_COD" selected>💵 Ship COD — Mở nắp thử mật chuẩn mới trả tiền</option>
-            <option value="MOMO_PREPAID">📱 Chuyển khoản MoMo 0977098166 (Ưu tiên Freeship)</option>
+            <option value="AGRIBANK_PREPAID">🏦 Chuyển khoản VietQR Agribank 8888977098166 - MAI THI HONG (Ưu tiên Freeship)</option>
           </select>
           <div id="momoBox" class="momo-hint">
-            <strong>MoMo chính chủ:</strong> <code>0977098166</code> • Nội dung: <code>MATONG + SĐT</code><br/>
-            <img src="../momo_qr.png" alt="QR MoMo 0977098166" style="max-width:160px;margin-top:8px;border-radius:8px;background:#fff;padding:4px;" />
+            <strong>Ngân hàng:</strong> Agribank (CN Long Khánh Đồng Nai - NAPAS 24/7)<br/>
+            <strong>Số TK:</strong> <code>8888977098166</code> • <strong>Chủ TK:</strong> <b>MAI THI HONG</b><br/>
+            <strong>Nội dung CK:</strong> <code>MATONG + SĐT</code> • Zalo hỗ trợ: <code>0977098166</code><br/>
+            <img id="agribankQrImg" src="./agribank_qr.jpg" alt="VietQR Agribank 8888977098166 MAI THI HONG" style="max-width:190px;margin-top:8px;border-radius:8px;background:#fff;padding:4px;" onerror="this.onerror=null;this.src='./agribank_qr.jpg';" />
           </div>
           <label for="note">Ghi chú thêm</label>
           <input type="text" id="note" placeholder="Ví dụ: Giao giờ hành chính..." />
@@ -154,10 +156,17 @@
         });
         function updateTotal() {
           const vol = parseFloat(document.getElementById('volume_liters').value || '1');
-          document.getElementById('totalPrice').innerText = Math.round(vol * UNIT_PRICE).toLocaleString('vi-VN') + ' VNĐ';
+          const amt = Math.round(vol * UNIT_PRICE);
+          document.getElementById('totalPrice').innerText = amt.toLocaleString('vi-VN') + ' VNĐ';
+          const qr = document.getElementById('agribankQrImg');
+          if (qr) {
+            qr.src = 'https://img.vietqr.io/image/970405-8888977098166-compact2.png?amount=' + amt + '&addInfo=MATONG&accountName=MAI%20THI%20HONG';
+          }
         }
         function toggleMomo() {
-          document.getElementById('momoBox').style.display = (document.getElementById('payment_method').value === 'MOMO_PREPAID') ? 'block' : 'none';
+          const val = document.getElementById('payment_method').value;
+          document.getElementById('momoBox').style.display = (val === 'AGRIBANK_PREPAID' || val === 'MOMO_PREPAID') ? 'block' : 'none';
+          updateTotal();
         }
         document.getElementById('orderForm').addEventListener('submit', async (e) => {
           e.preventDefault();
