@@ -1,5 +1,5 @@
 {
-  "api_base": "https://experience-regression-labs-august.trycloudflare.com",
+  "api_base": "https://tone-butter-dash-program.trycloudflare.com",
   "effective_price": 100000,
   "base_price": 200000,
   "discount_pct": 50,
@@ -10,5 +10,5 @@
   "bank_bin": "970405",
   "bank_account": "8888977098166",
   "account_holder": "MAI THI HONG",
-  "updated_at": "2026-11-29T12:17:51"
+  "updated_at": "2026-11-29T12:30:07"
 }
