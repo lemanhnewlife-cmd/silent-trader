@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silent CapitalGuard V2 (v1.1.0) — EA Breakout BTC D1 Thực Chiến 9 Tháng (+696%)</title>
+  <meta name="description" content="EA săn sóng Breakout BTC D1 thực chiến 9 tháng liên tục (+696.1%, Win Rate 74.89%, Profit Factor 1.70). Hiện anh Silent đang mở tải trải nghiệm miễn phí!" />
+  <style>
+    :root {
+      --bg:#060c18; --card:rgba(13,24,44,0.93); --border:rgba(56,189,248,0.22);
+      --accent:#38bdf8; --gold:#f5c451; --green:#22c55e; --text:#eef4ff; --muted:#94a3b8;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      font-family:'Segoe UI',system-ui,sans-serif;
+      background:radial-gradient(circle at top center,#112445 0%,var(--bg) 56%);
+      color:var(--text); min-height:100vh; padding:24px 16px 64px; line-height:1.58;
+    }
+    .wrap { max-width:1060px; margin:0 auto; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:20px; }
+    .back-link {
+      color:var(--accent); text-decoration:none; font-weight:600; font-size:14px;
+      padding:8px 14px; border-radius:10px; background:rgba(56,189,248,0.08); border:1px solid var(--border);
+    }
+    .badge {
+      display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px;
+      background:rgba(245,196,81,0.12); border:1px solid rgba(245,196,81,0.38); color:var(--gold); font-size:13px; font-weight:700;
+    }
+    .dot { width:8px; height:8px; border-radius:50%; background:var(--green); box-shadow:0 0 10px var(--green); }
+    .hero {
+      background:var(--card); border:1px solid var(--border); border-radius:20px;
+      padding:32px 24px; text-align:center; margin-bottom:26px; box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    }
+    h1 {
+      font-size:clamp(26px,4.5vw,42px); font-weight:800; margin:12px 0 10px;
+      background:linear-gradient(90deg,#ffffff,var(--gold),var(--accent)); -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    }
+    .subtitle { color:var(--muted); max-width:760px; margin:0 auto 22px; font-size:15.5px; }
+    .cta-row { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:13px 22px; border-radius:12px; font-weight:700; font-size:15px; text-decoration:none; border:none; cursor:pointer;
+    }
+    .btn-primary { background:linear-gradient(135deg,#22c55e,#059669); color:#021d12; }
+    .btn-gold { background:linear-gradient(135deg,#f5c451,#d97706); color:#1a1200; }
+    .btn-guide { background:rgba(56,189,248,0.1); color:var(--accent); border:1px solid var(--accent); }
+    .pill-row { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:18px; font-size:12.5px; color:#cbd5e1; }
+    .pill { padding:5px 12px; border-radius:999px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12); }
+    .section-title { font-size:21px; font-weight:800; margin:30px 0 14px; color:#fff; }
+    .stats-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-bottom:20px; }
+    .stat-card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; text-align:center; }
+    .stat-val { font-size:24px; font-weight:800; color:var(--green); }
+    .stat-val.gold { color:var(--gold); }
+    .stat-lbl { font-size:12.5px; color:var(--muted); margin-top:4px; }
+    .panel { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px; margin-bottom:20px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { padding:10px 12px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:left; }
+    th { color:var(--accent); font-size:13px; text-transform:uppercase; }
+    td.pos { color:var(--green); font-weight:700; }
+    span.wr { color:#fde047; font-weight:600; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px; }
+    .card h3 { font-size:16px; color:var(--gold); margin-bottom:8px; }
+    .card p { font-size:14px; color:var(--muted); }
+    .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .plan { background:var(--card); border:1.5px solid var(--border); border-radius:16px; padding:20px; cursor:pointer; transition:transform .15s ease,border-color .15s ease; }
+    .plan:hover { transform:translateY(-2px); border-color:var(--gold); }
+    .plan-best { border:2px solid var(--gold); box-shadow:0 10px 28px rgba(245,196,81,0.18); }
+    .plan-badge { display:inline-block; background:var(--gold); color:#111622; font-size:11px; font-weight:800; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
+    .plan-name { font-weight:800; font-size:15.5px; color:#fff; }
+    .plan-price { font-size:24px; font-weight:800; color:var(--green); margin:8px 0 4px; }
+    .plan-usd { font-size:13px; color:var(--accent); font-weight:700; margin-bottom:8px; }
+    .plan-desc { font-size:13.5px; color:var(--muted); }
+    .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; align-items:center; }
+    .qr-box { background:#fff; padding:12px; border-radius:14px; text-align:center; max-width:225px; margin:0 auto; }
+    .qr-box img { width:190px; height:auto; display:block; margin:0 auto; border-radius:8px; }
+    footer { text-align:center; margin-top:44px; font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back-link" href="./index.html">← Quay lại Kho SILENT Market Tool</a>
+      <span class="badge"><span class="dot"></span> EA THỰC CHIẾN 9 THÁNG • PHIÊN BẢN v1.1.0</span>
+    </div>
+
+    <section class="hero">
+      <span class="badge">🔥 Hiện anh Silent đang mở tải MIỄN PHÍ để anh em trải nghiệm thực chiến</span>
+      <h1>Silent CapitalGuard V2 — BTC D1 Breakout</h1>
+      <p class="subtitle">
+        Hệ thống EA tự động đánh phá vỡ đỉnh/đáy nến D1 trên <b>BTCUSD</b>, kiểm chứng thực tế liên tục <b>09 tháng</b>
+        (tăng trưởng <b>+696.1%</b>, thắng <b>9/9 tháng liên tiếp</b>, <b>0% nhồi lệnh</b>, luôn cài <b>SL cứng $250</b> &amp; <b>Trailing Stop $50</b> từng cent).
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-capitalguard-v2-v1.1.0/Silent_CapitalGuard_V2_v1.1.0_Portable.zip">⬇ Tải Miễn Phí Bộ Cài EA v1.1.0 (.ZIP)</a>
+        <a class="btn btn-gold" href="#bangGia4Ban">💎 Xem Bảng Giá 4 Phiên Bản ($10 – $200)</a>
+        <a class="btn btn-guide" href="#passviewZalo">🔍 Nhận Passview Live</a>
+        <a class="btn btn-guide" href="./silent-capitalguard-v2-guide.html">📖 Hướng Dẫn Cài MT5</a>
+      </div>
+      <div class="pill-row">
+        <span class="pill">MetaTrader 5 (Cent &amp; Standard)</span>
+        <span class="pill">Chạy 7 ngày/tuần (BTCUSD / BTCUSDc)</span>
+        <span class="pill">Dung lượng: 24.34 MB</span>
+        <span class="pill">SHA-256: 54ac8aa0362a5f6e...</span>
+      </div>
+    </section>
+
+    <h2 class="section-title">📊 Thống Kê Kiểm Toán Thực Tế (01/03/2026 – 01/12/2026 · 09 Tháng)</h2>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-val">+696.1%</div><div class="stat-lbl">Tăng trưởng vốn thực tế<br>(3,020 → 24,041.33 USC)</div></div>
+      <div class="stat-card"><div class="stat-val gold">9 / 9 Tháng</div><div class="stat-lbl">100% các tháng<br>đều có lãi ròng dương</div></div>
+      <div class="stat-card"><div class="stat-val">74.89%</div><div class="stat-lbl">Win Rate<br>(167 thắng / 56 thua · 223 lệnh)</div></div>
+      <div class="stat-card"><div class="stat-val gold">1.70</div><div class="stat-lbl">Profit Factor<br>(Lãi gộp 51,049 / Lỗ 30,028)</div></div>
+      <div class="stat-card"><div class="stat-val">34.85%</div><div class="stat-lbl">Max Drawdown<br>(ở mức Risk cao 8.5%–10%)</div></div>
+      <div class="stat-card"><div class="stat-val gold">0%</div><div class="stat-lbl">Không Martingale /<br>Không gồng lỗ âm</div></div>
+    </div>
+
+    <div class="panel">
+      <h3 style="color:var(--gold);margin-bottom:10px;">📈 Đường Cong Tăng Trưởng Vốn Thực Tế (223 Lệnh Live)</h3>
+      <svg viewBox="0 0 880 280" style="width:100%;height:auto;display:block;" role="img" aria-label="Biểu đồ tăng trưởng Equity 9 tháng">
+      <defs>
+        <linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#22c55e" stop-opacity="0.38"/>
+          <stop offset="100%" stop-color="#22c55e" stop-opacity="0.02"/>
+        </linearGradient>
+      </defs>
+      <line x1="62" y1="218.6" x2="856" y2="218.6" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/><text x="54" y="222.6" fill="#94a3b8" font-size="11" text-anchor="end">5k</text><line x1="62" y1="172.9" x2="856" y2="172.9" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/><text x="54" y="176.9" fill="#94a3b8" font-size="11" text-anchor="end">10k</text><line x1="62" y1="127.1" x2="856" y2="127.1" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/><text x="54" y="131.1" fill="#94a3b8" font-size="11" text-anchor="end">15k</text><line x1="62" y1="81.4" x2="856" y2="81.4" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/><text x="54" y="85.4" fill="#94a3b8" font-size="11" text-anchor="end">20k</text><line x1="62" y1="35.7" x2="856" y2="35.7" stroke="rgba(148,163,184,0.16)" stroke-dasharray="4 4"/><text x="54" y="39.7" fill="#94a3b8" font-size="11" text-anchor="end">25k</text>
+      <polygon points="62.0,246 62.0,241.4 86.8,234.9 111.6,228.3 136.4,230.6 161.2,223.8 186.1,223.1 210.9,224.5 235.7,210.8 260.5,208.9 285.3,212.0 310.1,204.1 334.9,205.9 359.8,217.2 384.6,213.7 409.4,203.6 434.2,197.2 459.0,193.2 483.8,187.1 508.6,172.6 533.4,171.5 558.2,147.3 583.1,154.4 607.9,118.4 632.7,148.5 657.5,142.3 682.3,120.3 707.1,122.9 731.9,109.9 756.8,79.2 781.6,66.5 806.4,55.5 831.2,33.4 856.0,44.5 856.0,246" fill="url(#eqFill)"/>
+      <polyline points="62.0,241.4 86.8,234.9 111.6,228.3 136.4,230.6 161.2,223.8 186.1,223.1 210.9,224.5 235.7,210.8 260.5,208.9 285.3,212.0 310.1,204.1 334.9,205.9 359.8,217.2 384.6,213.7 409.4,203.6 434.2,197.2 459.0,193.2 483.8,187.1 508.6,172.6 533.4,171.5 558.2,147.3 583.1,154.4 607.9,118.4 632.7,148.5 657.5,142.3 682.3,120.3 707.1,122.9 731.9,109.9 756.8,79.2 781.6,66.5 806.4,55.5 831.2,33.4 856.0,44.5" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="856.0" cy="44.5" r="5.5" fill="#f5c451" stroke="#0f172a" stroke-width="2"/>
+      <text x="848.0" y="34.5" fill="#f5c451" font-size="12" font-weight="800" text-anchor="end">24,041.33 USC (+696.1%)</text>
+      <text x="62.0" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-02-28</text><text x="235.7" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-05-01</text><text x="409.4" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-06-30</text><text x="583.1" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-08-26</text><text x="756.8" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-10-28</text><text x="856.0" y="270" fill="#94a3b8" font-size="11" text-anchor="middle">26-11-30</text>
+    </svg>
+    </div>
+
+    <div class="panel">
+      <h3 style="color:var(--gold);margin-bottom:10px;">📅 Bảng Lợi Nhuận Chi Tiết Từng Tháng (03/2026 – 11/2026)</h3>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Tháng</th><th>Số Lệnh</th><th>Lệnh Thắng</th><th>Win Rate</th><th>Lợi Nhuận Ròng</th></tr></thead>
+          <tbody><tr><td><b>03/2026</b></td><td>21</td><td>15</td><td><span class='wr'>71.4%</span></td><td class='pos'>+834.95 USC</td></tr>
+<tr><td><b>04/2026</b></td><td>26</td><td>17</td><td><span class='wr'>65.4%</span></td><td class='pos'>+1,756.13 USC</td></tr>
+<tr><td><b>05/2026</b></td><td>28</td><td>18</td><td><span class='wr'>64.3%</span></td><td class='pos'>+714.97 USC</td></tr>
+<tr><td><b>06/2026</b></td><td>22</td><td>18</td><td><span class='wr'>81.8%</span></td><td class='pos'>+312.24 USC</td></tr>
+<tr><td><b>07/2026</b></td><td>24</td><td>22</td><td><span class='wr'>91.7%</span></td><td class='pos'>+2,408.28 USC</td></tr>
+<tr><td><b>08/2026</b></td><td>30</td><td>25</td><td><span class='wr'>83.3%</span></td><td class='pos'>+5,214.31 USC</td></tr>
+<tr><td><b>09/2026</b></td><td>25</td><td>17</td><td><span class='wr'>68.0%</span></td><td class='pos'>+1,690.49 USC</td></tr>
+<tr><td><b>10/2026</b></td><td>22</td><td>16</td><td><span class='wr'>72.7%</span></td><td class='pos'>+4,447.45 USC</td></tr>
+<tr><td><b>11/2026</b></td><td>25</td><td>19</td><td><span class='wr'>76.0%</span></td><td class='pos'>+3,642.51 USC</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2 class="section-title">⚙️ Cơ Chế Hoạt Động Chuẩn Xác Của Chiến Lược</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>1. Bắt Sóng Breakout D1 (03:30 Server)</h3>
+        <p>Đúng 03:30 giờ Server mỗi ngày (08:30 sáng VN với sàn GMT+2), EA đặt sẵn 2 lệnh chờ <b>Buy Stop = High[D1 hôm qua]</b> và <b>Sell Stop = Low[D1 hôm qua]</b>.</p>
+      </div>
+      <div class="card">
+        <h3>2. SL Cứng $250 &amp; Trailing $50 Từng Cent</h3>
+        <p>Mỗi lệnh luôn có SL bảo vệ cố định $250 và TP thả nổi. Ngay khi chạy dương &gt;$50, EA bám sát khóa lãi dương từng $0.01 + đóng ngay nếu trượt giá bất lợi &gt;$50.</p>
+      </div>
+      <div class="card">
+        <h3>3. Bảo Vệ OCO &amp; Lãi Kép Auto-Risk</h3>
+        <p>Khớp 1 đầu tự xóa đầu đối diện tránh kẹp lệnh (có công tắc bật/tắt OCO). Tự động tính Lot theo % số dư (mặc định 8.5% giống bản gốc, hoặc chọn Fixed Lot an toàn hơn).</p>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="passviewZalo">🔍 Kiểm Chứng Live (Passview Tài Khoản Đang Chạy)</h2>
+    <div class="panel two-col">
+      <div>
+        <h3 style="color:var(--accent);margin-bottom:8px;">Xem Trực Tiếp Lịch Sử &amp; Lệnh Đang Chạy Trên MT5</h3>
+        <p style="color:#cbd5e1;font-size:14.5px;margin-bottom:12px;">
+          Tài khoản thực chiến đang duy trì vốn <b>24,041.33 USC</b> (đòn bẩy 1:500, tài khoản Hedge), chạy ổn định 24/7.
+          Để bảo mật thông tin tài khoản và hỗ trợ đúng anh em quan tâm nghiêm túc, anh Silent cấp <b>Passview trực tiếp qua Zalo</b>.
+        </p>
+        <a class="btn btn-primary" href="https://zalo.me/0342898202" target="_blank">💬 Quét QR hoặc Bấm Mở Zalo Anh Silent Nhận Passview</a>
+      </div>
+      <div class="qr-box">
+        <img src="./silent_zalo_contact_qr.png" alt="Mã QR Zalo Anh Silent" />
+        <div style="color:#0f172a;font-weight:800;font-size:12.5px;margin-top:6px;">QUÉT QR ZALO ANH SILENT</div>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="bangGia4Ban">💎 Bảng Giá 4 Phiên Bản (Từ Trải Nghiệm Đến Full Source Code)</h2>
+    <div class="plans">
+      <div class="plan" data-amount="0" data-code="FREE" data-label="Free 3 Ngày (0đ)">
+        <div class="plan-name">1. Bản Trải Nghiệm</div>
+        <div class="plan-price">0đ</div>
+        <div class="plan-usd">MIỄN PHÍ 03 NGÀY (72H)</div>
+        <div class="plan-desc">Tải về dùng thử ngay trên MT5 Demo hoặc Live với đầy đủ thông số chuẩn gốc.</div>
+      </div>
+      <div class="plan" data-amount="250000" data-code="M1" data-label="Gói 1 Tháng · 250.000đ ($10)">
+        <div class="plan-name">2. Gói 1 Tháng</div>
+        <div class="plan-price">250.000đ</div>
+        <div class="plan-usd">Tương đương $10 / 30 ngày</div>
+        <div class="plan-desc">Mở khóa bản quyền 30 ngày trên 1 máy (SLN1). Dễ dàng hoàn phí ngay từ 1–2 lệnh thắng.</div>
+      </div>
+      <div class="plan plan-best" data-amount="2500000" data-code="Y1" data-label="Gói 1 Năm · 2.500.000đ ($100)">
+        <span class="plan-badge">KHUYÊN DÙNG · TIẾT KIỆM 2 THÁNG</span>
+        <div class="plan-name">3. Gói 1 Năm</div>
+        <div class="plan-price">2.500.000đ</div>
+        <div class="plan-usd">Tương đương $100 / 365 ngày</div>
+        <div class="plan-desc">Mở khóa 365 ngày + cập nhật miễn phí mọi bản nâng cấp trong năm.</div>
+      </div>
+      <div class="plan" data-amount="5000000" data-code="FULL" data-label="Full Tính Năng + Code · 5.000.000đ ($200)">
+        <span class="plan-badge" style="background:#38bdf8;color:#04101f;">VIP DEVELOPER</span>
+        <div class="plan-name">4. Full Tính Năng + Full Code</div>
+        <div class="plan-price">5.000.000đ</div>
+        <div class="plan-usd">Tương đương $200 · TRỌN ĐỜI + .MQ5</div>
+        <div class="plan-desc">Mở khóa Trọn Đời không giới hạn + Bàn giao riêng File Mã Nguồn Gốc <code>.mq5</code> qua Zalo anh Silent.</div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:18px;border:1.5px solid rgba(34,197,94,0.45);">
+      <div class="two-col">
+        <div>
+          <h3 style="color:var(--green);font-size:18px;margin-bottom:8px;">🏦 Thanh Toán VietQR / MoMo — Nhận Mã SLN1 hoặc Code .mq5</h3>
+          <div style="font-size:14px;color:#e2e8f0;line-height:1.75;">
+            <div>• <b>Chuyển khoản Ngân hàng VietQR:</b> Agribank <code>8888977098166</code> — Chủ TK: <b>MAI THI HONG</b></div>
+            <div>• <b>Hoặc Ví MoMo:</b> <code>0977098166</code> — Chủ ví: <b>MAI THI HONG</b></div>
+            <div>• <b>Nội dung CK:</b> <code style="color:#fde047;">SILENTCAPITALGUARDV2 + MA MAY</code></div>
+            <div id="selectedPlanNote" style="color:#86efac;margin-top:6px;font-weight:700;">Bấm vào 1 trong 4 gói phía trên để tạo mã VietQR tự động đúng số tiền.</div>
+          </div>
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://zalo.me/0342898202" target="_blank" style="padding:10px 18px;font-size:14px;">💬 Gửi Bill Nhận Mã / File .mq5 Qua Zalo Anh Silent</a>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+          <div class="qr-box">
+            <img id="vietqrImg" src="./agribank_qr.jpg" alt="VietQR Agribank 8888977098166 MAI THI HONG" />
+            <div style="color:#b91c1c;font-weight:800;font-size:11.5px;margin-top:5px;">VIETQR · 8888977098166</div>
+          </div>
+          <div class="qr-box">
+            <img src="./silent_zalo_contact_qr.png" alt="QR Zalo Anh Silent" />
+            <div style="color:#0284c7;font-weight:800;font-size:11.5px;margin-top:5px;">ZALO ANH SILENT</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function() {
+        const plans = document.querySelectorAll('.plans .plan');
+        const qrImg = document.getElementById('vietqrImg');
+        const note = document.getElementById('selectedPlanNote');
+        plans.forEach(card => {
+          card.addEventListener('click', () => {
+            const amt = parseInt(card.dataset.amount || '0', 10);
+            const code = card.dataset.code || 'PRO';
+            const lbl = card.dataset.label || '';
+            if (amt <= 0) {
+              if (note) note.textContent = 'Bạn đang chọn Bản Trải Nghiệm 0đ (Free 3 ngày) — Bấm nút Tải Miễn Phí ở trên cùng để chạy ngay!';
+              return;
+            }
+            if (qrImg) {
+              qrImg.src = 'https://img.vietqr.io/image/970405-8888977098166-compact2.png?amount=' + amt + '&addInfo=' + encodeURIComponent('SILENTCAPITALGUARDV2 ' + code) + '&accountName=MAI%20THI%20HONG';
+            }
+            if (note) note.textContent = 'Đang chọn: ' + lbl + ' — Quét mã VietQR hoặc MoMo 0977098166, sau đó gửi bill qua Zalo anh Silent.';
+          });
+        });
+      })();
+    </script>
+
+    <footer>© 2026 Tập Đoàn SILENT · Liên hệ hỗ trợ, nhận Passview &amp; bàn giao Code: Quét QR Zalo anh Silent (zalo.me/0342898202).</footer>
+  </div>
+</body>
+</html>

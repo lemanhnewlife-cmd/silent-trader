@@ -1,8 +1,8 @@
 {
   "brand": "Silent",
   "storefront_url": "https://lemanhnewlife-cmd.github.io/silent-trader/market-tool/",
-  "updated_at": "2026-12-01T11:00:18",
-  "total_products": 19,
+  "updated_at": "2026-12-01T11:47:05",
+  "total_products": 20,
   "products": [
     {
       "id": "silent-hand",
@@ -492,6 +492,30 @@
           "version": "1.0.0",
           "date": "2026-12-01",
           "note": "Phát hành phiên bản v1.0.0 của Silent MT5 MultiManager Pro."
+        }
+      ]
+    },
+    {
+      "id": "silent-capitalguard-v2",
+      "name": "Silent CapitalGuard V2 — EA Breakout BTC D1",
+      "version": "1.1.0",
+      "category": "EA & Định lượng MT5",
+      "tag": "v1.1.0 • ĐANG MỞ FREE",
+      "price": "Đang mở Free · $10 / $100 / $200",
+      "desc": "Hệ thống EA săn sóng Breakout BTC D1 thực chiến 9 tháng liên tục (+696.1%, Win Rate 74.9%, 9/9 tháng lãi ròng, SL cứng $250, Trailing $50). Hiện đang mở tải trải nghiệm miễn phí!",
+      "url": "./silent-capitalguard-v2.html",
+      "guide_url": "./silent-capitalguard-v2-guide.html",
+      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-capitalguard-v2-v1.1.0/Silent_CapitalGuard_V2_v1.1.0_Portable.zip",
+      "apk_download_url": "",
+      "apk_size_mb": 0.0,
+      "zip_size_mb": 24.34,
+      "zip_sha256": "54ac8aa0362a5f6e3a0795fd7d6754b0b4b1906cdb3f556ec43b1eb6135eb68f",
+      "updated_at": "2026-12-01",
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-01",
+          "note": "Phát hành v1.1.0: Mở trải nghiệm miễn phí, tích hợp 4 phiên bản (Free 3 ngày / $10 / $100 / $200 Full Code .mq5), thống kê 9 tháng + QR Zalo anh Silent."
         }
       ]
     }
