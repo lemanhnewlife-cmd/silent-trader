@@ -1,8 +1,8 @@
 {
   "brand": "Silent",
   "storefront_url": "https://lemanhnewlife-cmd.github.io/silent-trader/market-tool/",
-  "updated_at": "2026-11-27T01:18:20",
-  "total_products": 18,
+  "updated_at": "2026-12-01T11:00:18",
+  "total_products": 19,
   "products": [
     {
       "id": "silent-hand",
@@ -468,6 +468,30 @@
           "version": "1.0.0",
           "date": "2026-11-27",
           "note": "Phát hành chính thức Silent Social Hook & Unicode Studio (Windows C-Native .EXE + Android .APK, miễn phí 3 ngày dùng thử)."
+        }
+      ]
+    },
+    {
+      "id": "silent-mt5-multimanager",
+      "name": "Silent MT5 MultiManager Pro",
+      "version": "1.0.0",
+      "category": "Phần mềm Doanh nghiệp & AI",
+      "tag": "v1.0.0 • FREE 3 NGÀY",
+      "price": "Free 3 ngày · Từ 199K",
+      "desc": "Phần mềm thương hiệu chính hãng Silent MT5 MultiManager Pro của Tập Đoàn Silent — miễn phí dùng thử 3 ngày, bảo mật cao, gọn nhẹ cho Windows.",
+      "url": "./silent-mt5-multimanager.html",
+      "guide_url": "./silent-mt5-multimanager-guide.html",
+      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-mt5-multimanager-v1.0.0/Silent_MT5_MultiManager_Pro_v1.0_Portable.zip",
+      "apk_download_url": "",
+      "apk_size_mb": 0.0,
+      "zip_size_mb": 35.68,
+      "zip_sha256": "083425de4959b796be7c04c918a2101001f8541727a1414e9332b50418cb19b1",
+      "updated_at": "2026-12-01",
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "note": "Phát hành phiên bản v1.0.0 của Silent MT5 MultiManager Pro."
         }
       ]
     }
