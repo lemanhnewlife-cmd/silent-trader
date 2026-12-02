@@ -4,11 +4,12 @@
   "base_price": 200000,
   "discount_pct": 50,
   "promo_until": "2026-12-25T23:59:59",
-  "momo_phone": "0977098166",
   "zalo_phone": "0977098166",
   "bank_name": "Agribank CN Long Khánh Đồng Nai",
   "bank_bin": "970405",
   "bank_account": "8888977098166",
   "account_holder": "MAI THI HONG",
-  "updated_at": "2026-12-02T10:46:23"
+  "freeship_min_liters": 3.0,
+  "cod_fee_under_3l_vnd": 25000,
+  "updated_at": "2026-12-02T11:44:47"
 }
