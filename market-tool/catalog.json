@@ -1,7 +1,7 @@
 {
   "brand": "Silent",
   "storefront_url": "https://lemanhnewlife-cmd.github.io/silent-trader/market-tool/",
-  "updated_at": "2026-12-01T12:27:20",
+  "updated_at": "2026-12-02T22:53:56",
   "total_products": 20,
   "products": [
     {
@@ -176,24 +176,29 @@
     {
       "id": "silent-poker-multiway",
       "name": "Silent Poker Multiway Solver",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Phần mềm Doanh nghiệp & AI",
-      "tag": "v1.0.0 • FREE 3 NGÀY",
+      "tag": "v1.0.1 • FREE 3 NGÀY",
       "price": "Free 3 ngày · Từ 99K",
       "desc": "Phần mềm thương hiệu chính hãng Silent Poker Multiway Solver của Tập Đoàn Silent — miễn phí dùng thử 3 ngày, bảo mật cao, gọn nhẹ cho Windows.",
       "url": "./silent-poker-multiway.html",
       "guide_url": "./silent-poker-multiway-guide.html",
-      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v1.0.0/Silent_Poker_Multiway_Solver_v1.0_Portable.zip",
-      "apk_download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v1.0.0/Silent_Poker_Multiway_Solver_v1.0.0_Mobile.apk",
+      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v1.0.1/Silent_Poker_Multiway_Solver_v1.0_Portable.zip",
+      "apk_download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v1.0.1/Silent_Poker_Multiway_Solver_v1.0.0_Mobile.apk",
       "apk_size_mb": 0.06,
-      "zip_size_mb": 29.85,
-      "zip_sha256": "4c2ff01c0d4075dfc8cc20852890b9434169e5de6c15acb0e50908b5ed1b2e1f",
-      "updated_at": "2026-11-25",
+      "zip_size_mb": 34.16,
+      "zip_sha256": "d9d848eb6ecc265d94e45fa5798dad535b6066d513539662fc99f4f5d66d1f65",
+      "updated_at": "2026-12-02",
       "changelog": [
         {
           "version": "1.0.0",
           "date": "2026-11-25",
           "note": "Phát hành phiên bản v1.0.0 của Silent Poker Multiway Solver."
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-02",
+          "note": "Phát hành phiên bản v1.0.1 của Silent Poker Multiway Solver."
         }
       ]
     },
