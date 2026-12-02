@@ -112,11 +112,11 @@
           <input type="text" id="website_hp" class="hp-field" tabindex="-1" autocomplete="off" />
           <label for="volume_liters">Chọn số lượng đặt mua *</label>
           <select id="volume_liters" onchange="updateTotal()">
-            <option value="1" selected>1 Lít — 100,000 VNĐ (Giảm 50% từ 200k)</option>
-            <option value="0.5">0.5 Lít (Dùng thử) — 50,000 VNĐ</option>
-            <option value="2">2 Lít (Gia đình tiết kiệm) — 200,000 VNĐ</option>
-            <option value="3">3 Lít (Biếu tặng Giáng Sinh) — 300,000 VNĐ</option>
-            <option value="5">5 Lít (Can lớn gia đình) — 500,000 VNĐ</option>
+            <option value="3" selected>3 Lít (Combo Khuyên Dùng — 300,000 VNĐ • MIỄN PHÍ SHIP)</option>
+            <option value="1">1 Lít — 100,000 VNĐ (+25k ship COD)</option>
+            <option value="0.5">0.5 Lít (Dùng thử) — 50,000 VNĐ (+25k ship COD)</option>
+            <option value="2">2 Lít (Gia đình tiết kiệm) — 200,000 VNĐ (+25k ship COD)</option>
+            <option value="5">5 Lít (Can lớn gia đình) — 500,000 VNĐ • MIỄN PHÍ SHIP</option>
           </select>
           <label for="customer_name">Họ và tên người nhận *</label>
           <input type="text" id="customer_name" required placeholder="Ví dụ: Chị Lan / Anh Minh" onfocus="trackOnce('CTA_CLICK')" />
@@ -125,11 +125,11 @@
           <label for="delivery_address">Địa chỉ nhận hàng chi tiết *</label>
           <textarea id="delivery_address" rows="3" required placeholder="Số nhà, Đường/Thôn, Phường/Xã, Quận/Huyện, Tỉnh/TP"></textarea>
           <label for="payment_method">Hình thức thanh toán</label>
-          <select id="payment_method" onchange="toggleMomo()">
-            <option value="SHIP_COD" selected>💵 Ship COD — Mở nắp thử mật chuẩn mới trả tiền</option>
-            <option value="AGRIBANK_PREPAID">🏦 Chuyển khoản VietQR Agribank 8888977098166 - MAI THI HONG (Ưu tiên Freeship)</option>
+          <select id="payment_method" onchange="toggleBankBox()">
+            <option value="SHIP_COD" selected>💵 Ship COD — Thử giọt mật vào nước lọc không tan mới trả tiền (Miễn ship từ 3L)</option>
+            <option value="BANK_TRANSFER">🏦 Chuyển khoản Agribank 8888977098166 - MAI THI HONG (MIỄN PHÍ SHIP mọi đơn)</option>
           </select>
-          <div id="momoBox" class="momo-hint">
+          <div id="bankBox" class="momo-hint" style="background:#1e293b;border-color:#f59e0b;color:#fef3c7;">
             <strong>Ngân hàng:</strong> Agribank (CN Long Khánh Đồng Nai - NAPAS 24/7)<br/>
             <strong>Số TK:</strong> <code>8888977098166</code> • <strong>Chủ TK:</strong> <b>MAI THI HONG</b><br/>
             <strong>Nội dung CK:</strong> <code>MATONG + SĐT</code> • Zalo hỗ trợ: <code>0977098166</code><br/>
@@ -138,8 +138,8 @@
           <label for="note">Ghi chú thêm</label>
           <input type="text" id="note" placeholder="Ví dụ: Giao giờ hành chính..." />
           <div class="total-bar">
-            <span>Tổng thanh toán:</span>
-            <span id="totalPrice">100,000 VNĐ</span>
+            <span>Tổng thanh toán (<span id="shipTag">MIỄN PHÍ SHIP</span>):</span>
+            <span id="totalPrice">300,000 VNĐ</span>
           </div>
           <button type="submit" id="submitBtn" class="btn-submit">🍯 ĐẶT HÀNG NGAY (100K/LÍT)</button>
         </form>
@@ -180,19 +180,25 @@
           }
         });
         function updateTotal() {
-          const vol = parseFloat(document.getElementById('volume_liters').value || '1');
-          const amt = Math.round(vol * UNIT_PRICE);
+          const vol = parseFloat(document.getElementById('volume_liters').value || '3');
+          const pm = document.getElementById('payment_method').value;
+          const ship = (vol >= 3.0 || pm === 'BANK_TRANSFER') ? 0 : 25000;
+          const amt = Math.round(vol * UNIT_PRICE) + ship;
+          document.getElementById('shipTag').innerText = ship === 0 ? 'MIỄN PHÍ SHIP' : 'gồm ship 25.000đ';
           document.getElementById('totalPrice').innerText = amt.toLocaleString('vi-VN') + ' VNĐ';
           const qr = document.getElementById('agribankQrImg');
           if (qr) {
-            qr.src = 'https://img.vietqr.io/image/970405-8888977098166-compact2.png?amount=' + amt + '&addInfo=MATONG&accountName=MAI%20THI%20HONG';
+            const ph = (document.getElementById('phone').value || '').replace(/\D/g, '');
+            const info = encodeURIComponent('MATONG ' + (ph || 'DAT HANG'));
+            qr.src = 'https://img.vietqr.io/image/970405-8888977098166-compact2.jpg?amount=' + amt + '&addInfo=' + info + '&accountName=MAI%20THI%20HONG';
           }
         }
-        function toggleMomo() {
+        function toggleBankBox() {
           const val = document.getElementById('payment_method').value;
-          document.getElementById('momoBox').style.display = (val === 'AGRIBANK_PREPAID' || val === 'MOMO_PREPAID') ? 'block' : 'none';
+          document.getElementById('bankBox').style.display = (val === 'BANK_TRANSFER') ? 'block' : 'none';
           updateTotal();
         }
+        updateTotal();
         document.getElementById('orderForm').addEventListener('submit', async (e) => {
           e.preventDefault();
           const btn = document.getElementById('submitBtn');
