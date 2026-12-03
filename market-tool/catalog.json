@@ -1,7 +1,7 @@
 {
   "brand": "Silent",
   "storefront_url": "https://lemanhnewlife-cmd.github.io/silent-trader/market-tool/",
-  "updated_at": "2026-12-03T07:15:39",
+  "updated_at": "2026-12-03T07:17:23",
   "total_products": 20,
   "products": [
     {
@@ -178,7 +178,7 @@
       "name": "Silent Poker Multiway Solver",
       "version": "2.0.0",
       "category": "Công cụ Định lượng & Poker",
-      "tag": "v2.0.0 • FREE 3 NGÀY",
+      "tag": "v2.0.0 • PC + APK",
       "price": "Từ 99K / Trọn đời 599K",
       "desc": "Phần mềm Giải Poker Multiway 6-Max Pure-Rust SWAR (>120x nhanh hơn, Nhập theo lượt thông minh Hybrid Rush/Regular, 702 KB siêu nhẹ).",
       "url": "./silent-poker-multiway.html",
