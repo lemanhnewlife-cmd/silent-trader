@@ -1,5 +1,5 @@
 {
-  "api_base": "https://antivirus-don-graph-parking.trycloudflare.com",
+  "api_base": "https://demo-direction-versions-companion.trycloudflare.com",
   "effective_price": 100000,
   "base_price": 200000,
   "discount_pct": 50,
@@ -11,5 +11,5 @@
   "account_holder": "MAI THI HONG",
   "freeship_min_liters": 3.0,
   "cod_fee_under_3l_vnd": 25000,
-  "updated_at": "2026-12-03T21:09:03"
+  "updated_at": "2026-12-03T23:19:53"
 }
