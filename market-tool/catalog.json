@@ -1,7 +1,7 @@
 {
   "brand": "Silent",
   "storefront_url": "https://lemanhnewlife-cmd.github.io/silent-trader/market-tool/",
-  "updated_at": "2026-12-03T07:51:02",
+  "updated_at": "2026-12-03T07:52:33",
   "total_products": 20,
   "products": [
     {
@@ -176,18 +176,18 @@
     {
       "id": "silent-poker-multiway",
       "name": "Silent Poker Multiway Solver",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "Công cụ Định lượng & Poker",
-      "tag": "v2.0.0 • PC + APK",
+      "tag": "v2.0.1 • FREE 3 NGÀY",
       "price": "Từ 99K / Trọn đời 599K",
-      "desc": "Phần mềm Giải Poker Multiway 6-Max Pure-Rust SWAR (>120x nhanh hơn, Nhập theo lượt thông minh Hybrid Rush/Regular, 702 KB siêu nhẹ).",
+      "desc": "Phần mềm Giải Poker Multiway 6-Max Pure-Rust SWAR (>118x nhanh hơn, Nhập theo lượt thông minh Hybrid Rush/Regular, 702 KB siêu nhẹ).",
       "url": "./silent-poker-multiway.html",
       "guide_url": "./silent-poker-multiway-guide.html",
-      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v2.0.0/Silent_Poker_Multiway_Solver_v1.0_Portable.zip",
-      "apk_download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v2.0.0/Silent_Poker_Multiway_Solver_v2.0.1_Mobile.apk",
+      "download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v2.0.1/Silent_Poker_Multiway_Solver_v1.0_Portable.zip",
+      "apk_download_url": "https://github.com/lemanhnewlife-cmd/silent-trader/releases/download/market-silent-poker-multiway-v2.0.1/Silent_Poker_Multiway_Solver_v2.0.1_Mobile.apk",
       "apk_size_mb": 0.06,
       "zip_size_mb": 0.89,
-      "zip_sha256": "9d07a2d482b83245de5f1b0aa98d7f9b71382e35816af7093e4ce6e37c2b5c48",
+      "zip_sha256": "b079b2af59cbe514c8473d2b4326bb6a381329b297401d1ea6e58b57cb64901c",
       "updated_at": "2026-12-03",
       "changelog": [
         {
@@ -204,6 +204,11 @@
           "version": "2.0.0",
           "date": "2026-12-03",
           "note": "v2.0.0: Kiến trúc lại 100% Pure-Rust SWAR (0.30ms/spot, nhanh hơn 128x), Nhập theo lượt thông minh + Fast-Forward + Undo, giảm 50.3% mã nguồn, sửa triệt để lỗi khởi động, đạt 100% Property Tests I1-I14."
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-03",
+          "note": "v2.0.1: Sửa lỗi thuế Multiway ảo Preflop (AKs vs UTG 2.5x = 3-Bet 7.5 BB), nâng cấp gợi ý tiếng Việt chi tiết theo bài thật từ SWAR, badge HERO cố định, đạt 100% Property Tests I1-I17."
         }
       ]
     },
