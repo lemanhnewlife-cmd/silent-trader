@@ -1,5 +1,5 @@
 {
-  "api_base": "https://triangle-differently-gardens-orange.trycloudflare.com",
+  "api_base": "https://freeware-scotia-merchant-monroe.trycloudflare.com",
   "effective_price": 100000,
   "base_price": 200000,
   "discount_pct": 50,
@@ -11,5 +11,5 @@
   "account_holder": "MAI THI HONG",
   "freeship_min_liters": 3.0,
   "cod_fee_under_3l_vnd": 25000,
-  "updated_at": "2026-12-08T08:17:48"
+  "updated_at": "2026-12-08T08:25:50"
 }

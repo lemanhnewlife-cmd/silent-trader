@@ -3,41 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mật Ong Nguyên Chất Silent Honey — Giảm 50% Còn 100,000đ/Lít (Đến 25/12/2026)</title>
-  <meta name="description" content="Mật ong nguyên chất 100% tự nhiên Silent Honey. Giảm 50% từ 200.000đ còn 100,000đ/Lít đến 25/12/2026. Ship COD đồng kiểm thử mật với nước lọc trước khi thanh toán." />
+  <title>Mật Ong Nguyên Chất Mai Hồng — Giảm 50% Còn 100,000đ/Lít (Đến 25/12/2026)</title>
+  <meta name="description" content="Mật ong nguyên chất 100% tự nhiên Mai Hồng. Giảm 50% từ 200.000đ còn 100,000đ/Lít đến 25/12/2026. Ship COD đồng kiểm thử mật với nước lọc trước khi thanh toán." />
   
   <style>
-    :root { --bg:#110d08; --card:#1d160e; --border:#3d2c16; --gold:#f59e0b; --gold2:#fbbf24; --green:#10b981; --text:#fef3c7; --muted:#cbd5e1; }
+    :root { --bg:#FFF8EB; --card:#FFFDF7; --border:#E7D3B0; --gold:#D97706; --gold2:#B45309; --red:#B91C1C; --green:#047857; --text:#3B1D0A; --muted:#6B4423; }
     * { box-sizing:border-box; margin:0; padding:0; font-family:'Segoe UI',system-ui,sans-serif; }
-    body { background:radial-gradient(circle at top,#271b0c 0%,var(--bg) 65%); color:var(--text); line-height:1.65; }
+    body { background:linear-gradient(180deg,#FFF3DA 0%,var(--bg) 55%); color:var(--text); line-height:1.65; }
     .container { max-width:980px; margin:0 auto; padding:20px 16px 60px; }
-    .top-badge { display:inline-block; background:rgba(239,68,68,0.22); border:1px solid #f87171; color:#fecaca; padding:6px 14px; border-radius:999px; font-weight:800; font-size:14px; margin-bottom:14px; }
+    .top-badge { display:inline-block; background:#FEE2E2; border:1px solid var(--red); color:var(--red); padding:6px 14px; border-radius:999px; font-weight:800; font-size:14px; margin-bottom:14px; }
     .hero { display:grid; grid-template-columns:1.15fr 0.85fr; gap:24px; align-items:start; }
     @media (max-width:780px) { .hero { grid-template-columns:1fr; } }
-    h1 { font-size:31px; line-height:1.25; color:#fff; margin-bottom:12px; }
-    h1 span { color:var(--gold2); }
-    .price-box { background:linear-gradient(135deg,#2b1e0d,#1c140a); border:2px solid var(--gold); border-radius:16px; padding:16px 20px; margin:16px 0; }
-    .price-big { font-size:33px; font-weight:800; color:#4ade80; }
+    h1 { font-size:31px; line-height:1.25; color:var(--text); margin-bottom:12px; }
+    h1 span { color:var(--gold); }
+    .price-box { background:var(--card); border:2px solid var(--gold); border-radius:16px; padding:16px 20px; margin:16px 0; box-shadow:0 6px 18px rgba(180,83,9,0.08); }
+    .price-big { font-size:33px; font-weight:800; color:var(--red); }
     .price-sub { font-size:15px; color:var(--muted); margin-top:4px; }
     .guarantees { list-style:none; margin:16px 0; }
-    .guarantees li { margin-bottom:10px; padding:12px 14px; background:var(--card); border:1px solid var(--border); border-radius:12px; font-size:15.5px; color:#f8fafc; }
-    .form-card { background:var(--card); border:2px solid var(--gold); border-radius:18px; padding:22px 18px; box-shadow:0 18px 40px rgba(0,0,0,0.55); position:sticky; top:16px; }
-    .form-title { font-size:21px; font-weight:800; color:#fff; text-align:center; margin-bottom:6px; }
+    .guarantees li { margin-bottom:10px; padding:12px 14px; background:var(--card); border:1px solid var(--border); border-radius:12px; font-size:15.5px; color:var(--text); }
+    .photo-gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:18px 0; }
+    @media (max-width:640px) { .photo-gallery { grid-template-columns:1fr; } }
+    .photo-gallery img { width:100%; height:180px; object-fit:cover; border-radius:12px; border:1px solid var(--border); }
+    .form-card { background:var(--card); border:2px solid var(--gold); border-radius:18px; padding:22px 18px; box-shadow:0 12px 30px rgba(59,29,10,0.12); position:sticky; top:16px; }
+    .form-title { font-size:21px; font-weight:800; color:var(--text); text-align:center; margin-bottom:6px; }
     .form-subtitle { font-size:13.5px; color:var(--muted); text-align:center; margin-bottom:14px; }
-    label { display:block; font-size:14.5px; font-weight:600; margin:10px 0 5px; color:#fde68a; }
-    input,select,textarea { width:100%; padding:12px; border-radius:10px; border:1px solid #4b3820; background:#120d07; color:#fff; font-size:15.5px; outline:none; }
-    .total-bar { margin-top:14px; padding:11px 14px; border-radius:10px; background:rgba(16,185,129,0.14); border:1px solid var(--green); display:flex; justify-content:space-between; font-size:16.5px; font-weight:700; color:#d1fae5; }
-    .momo-hint { display:none; margin-top:10px; padding:12px; border-radius:10px; background:#2a1225; border:1px solid #ec4899; color:#fbcfe8; font-size:14px; }
-    .btn-submit { width:100%; margin-top:16px; padding:15px; border:none; border-radius:12px; background:linear-gradient(135deg,#f59e0b,#d97706); color:#110d08; font-size:17px; font-weight:900; cursor:pointer; }
+    label { display:block; font-size:14.5px; font-weight:600; margin:10px 0 5px; color:var(--text); }
+    input,select,textarea { width:100%; padding:12px; border-radius:10px; border:1px solid var(--border); background:#FFFFFF; color:var(--text); font-size:15.5px; outline:none; }
+    .total-bar { margin-top:14px; padding:11px 14px; border-radius:10px; background:#ECFDF5; border:1px solid var(--green); display:flex; justify-content:space-between; font-size:16.5px; font-weight:700; color:#065F46; }
+    .momo-hint { display:none; margin-top:10px; padding:12px; border-radius:10px; background:#FEF3C7; border:1px solid var(--gold); color:var(--text); font-size:14px; }
+    .btn-submit { width:100%; margin-top:16px; padding:15px; border:none; border-radius:12px; background:linear-gradient(135deg,#D97706,#B45309); color:#FFFFFF; font-size:17px; font-weight:900; cursor:pointer; }
     .result-box { display:none; margin-top:14px; padding:14px; border-radius:12px; font-size:15px; }
-    .result-ok { background:rgba(16,185,129,0.2); border:2px solid var(--green); color:#ecfdf5; }
-    .result-err { background:rgba(239,68,68,0.2); border:2px solid #ef4444; color:#fee2e2; }
+    .result-ok { background:#ECFDF5; border:2px solid var(--green); color:#065F46; }
+    .result-err { background:#FEF2F2; border:2px solid var(--red); color:#991B1B; }
     .niche-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; margin-top:18px; }
-    .niche-card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; text-decoration:none; color:#fef3c7; display:block; }
-    .niche-card:hover { border-color:var(--gold2); }
+    .niche-card { background:#FFFFFF; border:1px solid var(--border); border-radius:12px; padding:14px; text-decoration:none; color:var(--text); display:block; }
+    .niche-card:hover { border-color:var(--gold); }
     .niche-card h3 { color:var(--gold2); font-size:16px; margin-bottom:6px; }
     .niche-card p { color:var(--muted); font-size:14px; }
-    .article-box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-top:18px; color:#e2e8f0; }
+    .article-box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-top:18px; color:var(--text); }
     .article-box h2 { color:var(--gold2); font-size:20px; margin-bottom:10px; }
     .hp-field { position:absolute; left:-9999px; opacity:0; height:0; width:0; }
   </style>
@@ -61,62 +64,67 @@
           <li>🌿 <strong>Không Pha Đường Công Nghiệp:</strong> Phát hiện mật pha đường hoàn tiền gấp đôi ngay lập tức.</li>
           <li>🚚 <strong>Đóng Gói Chống Tràn 3 Lớp:</strong> Kho gia đình chiết chai sạch, quấn kín nắp + xốp nổ gửi bưu cục trong ngày.</li>
         </ul>
+        <div class="photo-gallery">
+          <img src="./images/mai_hong_01_pouring.png" alt="Rót mật ong nguyên chất Mai Hồng sánh đặc" loading="lazy" />
+          <img src="./images/mai_hong_02_chanh_dao_nghe.png" alt="Mật ong nguyên chất Mai Hồng ngâm chanh đào nghệ" loading="lazy" />
+          <img src="./images/mai_hong_03_dong_goi_cod.png" alt="Đóng gói mật ong Mai Hồng ship COD toàn quốc" loading="lazy" />
+        </div>
         <div class="article-box">
           <h2>📚 Chuyên Đề Công Dụng & Cách Dùng Mật Ong Nguyên Chất</h2>
           <div class="niche-grid">
-            <a class="niche-card" href="./matongwaxlongtunhien.html"><h3>🍯 Mật Ong Nguyên Chất Wax Lông Tự Nhiên</h3><p>Chuyên đề v53_matongwaxlongtunhien • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matonghoadududuc.html"><h3>🍯 Mật Ong Ngâm Hoa Đu Đủ Đực</h3><p>Chuyên đề v52_matonghoadududuc • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongtaytebaochet.html"><h3>🍯 Mật Ong Nguyên Chất Tẩy Tế Bào Chết Toàn Thân</h3><p>Chuyên đề v51_matongtaytebaochet • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongchamsocdamat.html"><h3>🍯 Mat ong cham soc da mat</h3><p>Chuyên đề v50_matongchamsocdamat • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphaphuchong.html"><h3>🍯 Mat ong pha nuoc am buoi sang</h3><p>Chuyên đề v49_matongphaphuchong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnangluongdangoai.html"><h3>🍯 Mật Ong Năng Lượng Cho Chuyến Dã Ngoại</h3><p>Chuyên đề v48_matongnangluongdangoai • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matonghocsinhmuthing.html"><h3>🍯 Mật Ong Nguyên Chất Tiếp Sức Mùa Thi</h3><p>Chuyên đề v47_matonghocsinhmuthing • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./chien-dich-mat-ong-v46.html"><h3>🍯 Ưu Đãi Mật Ong Nguyên Chất Đợt 46 — Giảm 50% Còn 100k/Lít</h3><p>Chuyên đề v46_chien_dich_mat_ong_v46 • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphanuoccham.html"><h3>🍯 Mật Ong Nguyên Chất Pha Nước Chấm</h3><p>Chuyên đề v45_matongphanuoccham • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnauansach.html"><h3>🍯 Mat ong nguyen chat nau an sach</h3><p>Chuyên đề v44_matongnauansach • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnauansuckhoe.html"><h3>🍯 Mat ong nau an suc khoe</h3><p>Chuyên đề v43_matongnauansuckhoe • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongsuachuathaomoc.html"><h3>🍯 Mat ong sua chua thao moc</h3><p>Chuyên đề v42_matongsuachuathaomoc • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnaunuongmonngon.html"><h3>🍯 Mật ong nguyên chất nấu nướng món ngon gia đình</h3><p>Chuyên đề v41_matongnaunuongmonngon • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnhietmiengviemloi.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Nhiệt Miệng Và Viêm Lợi</h3><p>Chuyên đề v40_matongnhietmiengviemloi • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphasinhtosualac.html"><h3>🍯 Mật Ong Nguyên Chất Pha Sinh Tố Và Sữa Lắc</h3><p>Chuyên đề v39_matongphasinhtosualac • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongngamhatdinhduong.html"><h3>🍯 Mật Ong Ngâm Hạt Dinh Dưỡng</h3><p>Chuyên đề v38_matongngamhatdinhduong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongmuathitinhtao.html"><h3>🍯 Mật Ong Nguyên Chất Tiếp Sức Mùa Thi</h3><p>Chuyên đề v37_matongmuathitinhtao • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matonggiairuou.html"><h3>🍯 Mật Ong Nguyên Chất Giải Rượu</h3><p>Chuyên đề v36_matonggiairuou • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongduongmoihong.html"><h3>🍯 Mật Ong Dưỡng Môi Hồng Tự Nhiên</h3><p>Chuyên đề v35_matongduongmoihong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matonggiamcanlanhmanh.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Giảm Cân Lành Mạnh</h3><p>Chuyên đề v34_matonggiamcanlanhmanh • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongchomebau.html"><h3>🍯 Mật Ong Nguyên Chất Cho Mẹ Bầu</h3><p>Chuyên đề v33_matongchomebau • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongtapyogathien.html"><h3>🍯 Mật Ong Nguyên Chất Cho Người Tập Yoga Và Thiền</h3><p>Chuyên đề v32_matongtapyogathien • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphanuocep.html"><h3>🍯 Mật Ong Nguyên Chất Pha Nước Ép Trái Cây</h3><p>Chuyên đề v31_matongphanuocep • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongbuasangnangluong.html"><h3>🍯 Mật Ong Bữa Sáng Năng Lượng</h3><p>Chuyên đề v30_matongbuasangnangluong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongduongtoc.html"><h3>🍯 Mật Ong Nguyên Chất Dưỡng Tóc Chắc Khỏe</h3><p>Chuyên đề v29_matongduongtoc • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongnguoicaotuoi.html"><h3>🍯 Mật Ong Nguyên Chất Cho Người Cao Tuổi</h3><p>Chuyên đề v28_matongnguoicaotuoi • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongbaovegianghat.html"><h3>🍯 Mật Ong Nguyên Chất Bảo Vệ Giọng Hát</h3><p>Chuyên đề v27_matongbaovegianghat • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongdanvanphong.html"><h3>🍯 Mật Ong Nguyên Chất Cho Dân Văn Phòng</h3><p>Chuyên đề v26_matongdanvanphong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongngamhoaqua.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Hoa Quả</h3><p>Chuyên đề v25_matongngamhoaqua • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongduongdamat.html"><h3>🍯 Mật Ong Nguyên Chất Dưỡng Da Mặt</h3><p>Chuyên đề v24_matongduongdamat • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphatrahoathaomoc.html"><h3>🍯 Mật Ong Nguyên Chất Pha Trà Hoa Thảo Mộc</h3><p>Chuyên đề v23_matongphatrahoathaomoc • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./chien-dich-mat-ong-v22.html"><h3>🍯 Ưu Đãi Mật Ong Nguyên Chất Đợt 22 — Giảm 50% Còn 100k/Lít</h3><p>Chuyên đề v22_chien_dich_mat_ong_v22 • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongchonglaohoa.html"><h3>🍯 Mật Ong Chống Lão Hóa</h3><p>Chuyên đề v21_matongchonglaohoa • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongngamsaffron.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Saffron</h3><p>Chuyên đề v20_matongngamsaffron • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongtronsaladeatclean.html"><h3>🍯 Mật Ong Nguyên Chất Trộn Salad Eat Clean</h3><p>Chuyên đề v19_matongtronsaladeatclean • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongphacafe.html"><h3>🍯 Mật Ong Nguyên Chất Pha Cà Phê</h3><p>Chuyên đề v18_matongphacafe • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongngamtoikhangsinhtunhien.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Tỏi Kháng Sinh Tự Nhiên</h3><p>Chuyên đề v17_matongngamtoikhangsinhtu • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongngungon.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Ngủ Ngon</h3><p>Chuyên đề v16_matongngungon • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongtangdekhangtreem.html"><h3>🍯 Mật Ong Nguyên Chất Tăng Đề Kháng Cho Trẻ</h3><p>Chuyên đề v15_matongtangdekhangtreem • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongthayduong.html"><h3>🍯 Mật Ong Nguyên Chất Thay Thế Đường Trắng</h3><p>Chuyên đề v14_matongthayduong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./matongtapgym.html"><h3>🍯 Mật Ong Nguyên Chất Tăng Lực Cho Người Tập Gym</h3><p>Chuyên đề v13_matongtapgym • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./chai-dung-thu-50k.html"><h3>🍯 Trải Nghiệm Mở Hàng: Chai Dùng Thử 0.5 Lít Mật Ong Nguyên Chất Chỉ 50.000đ</h3><p>Chuyên đề v12_chai_dung_thu_50k • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./tra-cam-que-mat-ong.html"><h3>🍯 Công Thức Trà Cam Quế Mật Ong Nguyên Chất Thơm Lừng Tại Nhà</h3><p>Chuyên đề v11_tra_cam_que_mat_ong • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./mat-ong-gung-am-bung.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Gừng Tươi Giữ Ấm Bụng & Ngủ Ngon</h3><p>Chuyên đề v10_mat_ong_gung_am_bung • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./cach-thu-mat-ong-chuan.html"><h3>🍯 3 Mẹo Thử Mật Ong Nguyên Chất Chuẩn 100% Trước Mặt Shipper</h3><p>Chuyên đề v09_cach_thu_mat_ong_chuan • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./combo-gia-dinh-2-lit.html"><h3>🍯 Combo Gia Đình & Văn Phòng: 2 Lít Mật Ong Nguyên Chất Chỉ 200.000đ</h3><p>Chuyên đề v08_combo_gia_dinh_2_lit • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./duong-am-mua-hanh-kho.html"><h3>🍯 Dưỡng Ẩm Tự Nhiên Mùa Đông Hanh Khô Với Mật Ong Nguyên Chất</h3><p>Chuyên đề v07_duong_am_mua_hanh_kho • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./uop-nuong-lam-banh.html"><h3>🍯 Mật Ong Nguyên Chất Ướp Đồ Nướng BBQ & Làm Bánh Vàng Óng</h3><p>Chuyên đề v06_uop_nuong_lam_banh • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./ngam-dong-trung-sam.html"><h3>🍯 Mật Ong Nguyên Chất Sánh Đặc Ngâm Đông Trùng Hạ Thảo & Nhân Sâm</h3><p>Chuyên đề v05_ngam_dong_trung_sam • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./detox-chanh-am-sang.html"><h3>🍯 Nước Ấm Chanh Mật Ong Nguyên Chất Thanh Lọc Cơ Thể Buổi Sáng</h3><p>Chuyên đề v04_detox_chanh_am_sang • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./qua-giang-sinh-25-12.html"><h3>🍯 Quà Biếu Sức Khỏe Giáng Sinh 25/12 — Mật Ong Nguyên Chất Cao Cấp</h3><p>Chuyên đề v03_qua_giang_sinh_25_12 • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./tinh-bot-nghe-da-day.html"><h3>🍯 Mật Ong Nguyên Chất Trộn Tinh Bột Nghệ Êm Dạ Dày Buổi Sáng</h3><p>Chuyên đề v02_tinh_bot_nghe_da_day • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
-<a class="niche-card" href="./chanh-dao-mua-lanh.html"><h3>🍯 Ngâm Chanh Đào Mật Ong Nguyên Chất Giữ Ấm Cổ Họng Mùa Lạnh</h3><p>Chuyên đề v01_chanh_dao_mua_lanh • Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+            <a class="niche-card" href="./matongwaxlongtunhien.html"><h3>🍯 Mật Ong Nguyên Chất Wax Lông Tự Nhiên</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matonghoadududuc.html"><h3>🍯 Mật Ong Ngâm Hoa Đu Đủ Đực</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongtaytebaochet.html"><h3>🍯 Mật Ong Nguyên Chất Tẩy Tế Bào Chết Toàn Thân</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongchamsocdamat.html"><h3>🍯 Mat ong cham soc da mat</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphaphuchong.html"><h3>🍯 Mat ong pha nuoc am buoi sang</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnangluongdangoai.html"><h3>🍯 Mật Ong Năng Lượng Cho Chuyến Dã Ngoại</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matonghocsinhmuthing.html"><h3>🍯 Mật Ong Nguyên Chất Tiếp Sức Mùa Thi</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./chien-dich-mat-ong-v46.html"><h3>🍯 Ưu Đãi Mật Ong Nguyên Chất Đợt 46 — Giảm 50% Còn 100k/Lít</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphanuoccham.html"><h3>🍯 Mật Ong Nguyên Chất Pha Nước Chấm</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnauansach.html"><h3>🍯 Mat ong nguyen chat nau an sach</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnauansuckhoe.html"><h3>🍯 Mat ong nau an suc khoe</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongsuachuathaomoc.html"><h3>🍯 Mat ong sua chua thao moc</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnaunuongmonngon.html"><h3>🍯 Mật ong nguyên chất nấu nướng món ngon gia đình</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnhietmiengviemloi.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Nhiệt Miệng Và Viêm Lợi</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphasinhtosualac.html"><h3>🍯 Mật Ong Nguyên Chất Pha Sinh Tố Và Sữa Lắc</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongngamhatdinhduong.html"><h3>🍯 Mật Ong Ngâm Hạt Dinh Dưỡng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongmuathitinhtao.html"><h3>🍯 Mật Ong Nguyên Chất Tiếp Sức Mùa Thi</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matonggiairuou.html"><h3>🍯 Mật Ong Nguyên Chất Giải Rượu</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongduongmoihong.html"><h3>🍯 Mật Ong Dưỡng Môi Hồng Tự Nhiên</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matonggiamcanlanhmanh.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Giảm Cân Lành Mạnh</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongchomebau.html"><h3>🍯 Mật Ong Nguyên Chất Cho Mẹ Bầu</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongtapyogathien.html"><h3>🍯 Mật Ong Nguyên Chất Cho Người Tập Yoga Và Thiền</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphanuocep.html"><h3>🍯 Mật Ong Nguyên Chất Pha Nước Ép Trái Cây</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongbuasangnangluong.html"><h3>🍯 Mật Ong Bữa Sáng Năng Lượng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongduongtoc.html"><h3>🍯 Mật Ong Nguyên Chất Dưỡng Tóc Chắc Khỏe</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongnguoicaotuoi.html"><h3>🍯 Mật Ong Nguyên Chất Cho Người Cao Tuổi</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongbaovegianghat.html"><h3>🍯 Mật Ong Nguyên Chất Bảo Vệ Giọng Hát</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongdanvanphong.html"><h3>🍯 Mật Ong Nguyên Chất Cho Dân Văn Phòng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongngamhoaqua.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Hoa Quả</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongduongdamat.html"><h3>🍯 Mật Ong Nguyên Chất Dưỡng Da Mặt</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphatrahoathaomoc.html"><h3>🍯 Mật Ong Nguyên Chất Pha Trà Hoa Thảo Mộc</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./chien-dich-mat-ong-v22.html"><h3>🍯 Ưu Đãi Mật Ong Nguyên Chất Đợt 22 — Giảm 50% Còn 100k/Lít</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongchonglaohoa.html"><h3>🍯 Mật Ong Chống Lão Hóa</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongngamsaffron.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Saffron</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongtronsaladeatclean.html"><h3>🍯 Mật Ong Nguyên Chất Trộn Salad Eat Clean</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongphacafe.html"><h3>🍯 Mật Ong Nguyên Chất Pha Cà Phê</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongngamtoikhangsinhtunhien.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Tỏi Kháng Sinh Tự Nhiên</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongngungon.html"><h3>🍯 Mật Ong Nguyên Chất Hỗ Trợ Ngủ Ngon</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongtangdekhangtreem.html"><h3>🍯 Mật Ong Nguyên Chất Tăng Đề Kháng Cho Trẻ</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongthayduong.html"><h3>🍯 Mật Ong Nguyên Chất Thay Thế Đường Trắng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./matongtapgym.html"><h3>🍯 Mật Ong Nguyên Chất Tăng Lực Cho Người Tập Gym</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./chai-dung-thu-50k.html"><h3>🍯 Trải Nghiệm Mở Hàng: Chai Dùng Thử 0.5 Lít Mật Ong Nguyên Chất Chỉ 50.000đ</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./tra-cam-que-mat-ong.html"><h3>🍯 Công Thức Trà Cam Quế Mật Ong Nguyên Chất Thơm Lừng Tại Nhà</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./mat-ong-gung-am-bung.html"><h3>🍯 Mật Ong Nguyên Chất Ngâm Gừng Tươi Giữ Ấm Bụng & Ngủ Ngon</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./cach-thu-mat-ong-chuan.html"><h3>🍯 3 Mẹo Thử Mật Ong Nguyên Chất Chuẩn 100% Trước Mặt Shipper</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./combo-gia-dinh-2-lit.html"><h3>🍯 Combo Gia Đình & Văn Phòng: 2 Lít Mật Ong Nguyên Chất Chỉ 200.000đ</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./duong-am-mua-hanh-kho.html"><h3>🍯 Dưỡng Ẩm Tự Nhiên Mùa Đông Hanh Khô Với Mật Ong Nguyên Chất</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./uop-nuong-lam-banh.html"><h3>🍯 Mật Ong Nguyên Chất Ướp Đồ Nướng BBQ & Làm Bánh Vàng Óng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./ngam-dong-trung-sam.html"><h3>🍯 Mật Ong Nguyên Chất Sánh Đặc Ngâm Đông Trùng Hạ Thảo & Nhân Sâm</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./detox-chanh-am-sang.html"><h3>🍯 Nước Ấm Chanh Mật Ong Nguyên Chất Thanh Lọc Cơ Thể Buổi Sáng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./qua-giang-sinh-25-12.html"><h3>🍯 Quà Biếu Sức Khỏe Giáng Sinh 25/12 — Mật Ong Nguyên Chất Cao Cấp</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./tinh-bot-nghe-da-day.html"><h3>🍯 Mật Ong Nguyên Chất Trộn Tinh Bột Nghệ Êm Dạ Dày Buổi Sáng</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
+<a class="niche-card" href="./chanh-dao-mua-lanh.html"><h3>🍯 Ngâm Chanh Đào Mật Ong Nguyên Chất Giữ Ấm Cổ Họng Mùa Lạnh</h3><p>Giá ưu đãi 100,000đ/Lít (Giảm 50% đến 25/12/2026) → Xem ngay</p></a>
 
           </div>
         </div>
